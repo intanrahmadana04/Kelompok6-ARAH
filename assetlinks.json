@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.kelompok6.arah",
-        "sha256_cert_fingerprints": ["D1:83:A7:71:DD:A5:61:30:D5:DE:6E:DF:72:FD:FE:09:87:EE:66:D1:15:F7:0E:2E:09:01:0D:BE:19:FE:82:66"]
-      }
-    }]
